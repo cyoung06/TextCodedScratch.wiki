@@ -11,9 +11,13 @@ Require "Motion";
 ## Defined Functions
 
 All named object can be
-_mouse_ : mouse
-_random_ : random pos
-spritename : spritename
+
+`_mouse_` : mouse
+
+`_random_` : random pos
+
+`spritename` : sprite named spritename
+
 
 
 `Motion::glideNamed(name: Text, time: Text)` : glide to named object `name` in `time` seconds
