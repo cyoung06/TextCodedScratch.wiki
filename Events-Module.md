@@ -10,6 +10,8 @@ Require "Events";
 
 ## Defined Functions
 
+N/A
+
 ## Defined Events
 
 `Events::OnGreenFlagClicked` : Triggers when green flag gets clicked
