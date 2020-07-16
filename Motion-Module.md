@@ -8,7 +8,8 @@ Motion module can be imported via
 Require "Motion";
 ```
 
-## Defined Functions
+## What is named object that will appear later
+
 
 All named object can be
 
@@ -18,7 +19,7 @@ All named object can be
 
 `spritename` : sprite named spritename
 
-
+## Defined Functions
 
 `Motion::glideNamed(name: Text, time: Text)` : glide to named object `name` in `time` seconds
 
